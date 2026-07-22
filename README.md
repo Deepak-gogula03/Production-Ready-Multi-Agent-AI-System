@@ -188,6 +188,18 @@ This architecture closely resembles how modern organizations distribute responsi
 
 ---
 
+# 🏛️ Multi-Agent Architecture Comparison
+
+This project progressively demonstrates three different Multi-Agent orchestration strategies, each introducing a higher level of coordination and scalability.
+
+| Architecture | Coordination | Routing Strategy | Scalability | Enterprise Usage |
+|--------------|-------------|------------------|-------------|------------------|
+| **Simple Multi-Agent** | Direct collaboration between specialized agents | Static | Medium | Small AI workflows |
+| **Supervisor-Based Multi-Agent** | Supervisor coordinates specialist agents | Dynamic | High | Business process automation |
+| **Hierarchical Multi-Agent** | CEO delegates to Team Leaders, who coordinate specialist agents | Multi-Level | Very High | Enterprise AI Organizations |
+
+---
+
 # 🌍 Real-World Applications
 
 The architecture demonstrated in this project can be extended to build enterprise AI systems such as:
@@ -257,43 +269,63 @@ These patterns closely resemble the architecture of modern enterprise AI systems
 
 ---
 
-# 🏗️ System Architecture
+# 🏗️ System Architectures
 
-> **Architecture Diagram Placeholder**
+This repository demonstrates four different architectural perspectives of the overall Multi-Agent AI system.
 
-```text
-                    User
-                      │
-                      ▼
-             LangGraph StateGraph
-                      │
-                      ▼
-          Multi-Agent Orchestrator
-                      │
-     ┌────────────────┼────────────────┐
-     │                │                │
-     ▼                ▼                ▼
-Simple Agents   Supervisor Agent    CEO Agent
-                                     │
-                    ┌────────────────┴────────────────┐
-                    ▼                                 ▼
-         Research Team Leader             Writing Team Leader
-             │          │                   │            │
-             ▼          ▼                   ▼            ▼
-    Data Researcher  Market Researcher  Technical Writer Summary Writer
-                    │
-                    ▼
-               Tool Calling
-             (Tavily Search)
-                    │
-                    ▼
-              MemorySaver State
-                    │
-                    ▼
-             Final AI Response
-```
+---
 
-The architecture demonstrates progressively advanced orchestration strategies, beginning with simple agent collaboration, evolving to supervisor-driven execution, and culminating in a hierarchical enterprise structure where executive agents coordinate entire teams of specialized AI workers through LangGraph's graph-based workflow engine.
+# 1️⃣ Overall System Architecture
+
+> 📷 Add **overall_system_architecture.png**
+
+This diagram provides a high-level overview of how LangGraph orchestrates different Multi-Agent workflows while integrating MemorySaver, Tool Calling, and external knowledge retrieval.
+
+---
+
+# 2️⃣ Simple Multi-Agent Architecture
+
+> 📷 Add **simple_multi_agent_architecture.png**
+
+This architecture demonstrates direct collaboration between specialized AI agents.
+
+The workflow consists of independent agents that execute tasks sequentially. Each agent completes its responsibility before handing execution to the next agent.
+
+This architecture is ideal for understanding the fundamentals of Multi-Agent Systems.
+
+---
+
+# 3️⃣ Supervisor-Based Multi-Agent Architecture
+
+> 📷 Add **supervisor_architecture.png**
+
+This workflow introduces a dedicated Supervisor Agent responsible for coordinating specialist agents.
+
+Instead of agents deciding execution order themselves, the Supervisor dynamically analyzes workflow progress and selects the next appropriate agent.
+
+This greatly improves workflow flexibility and scalability.
+
+---
+
+# 4️⃣ Hierarchical Multi-Agent Architecture
+
+> 📷 Add **hierarchical_architecture.png**
+
+This architecture simulates an enterprise organizational hierarchy.
+
+The CEO Agent delegates work to Team Leaders, who further coordinate specialist agents responsible for research, analysis, and content generation.
+
+This architecture demonstrates scalable AI organizations capable of handling complex business workflows.
+
+---
+
+# 5️⃣ End-to-End Workflow
+
+> 📷 Add **workflow.png**
+
+This workflow illustrates the complete execution lifecycle from user request to final AI-generated response, including graph initialization, routing, memory management, tool calling, and response generation.
+
+---
 
 # ⚙️ Technical Implementation
 
@@ -308,6 +340,28 @@ The notebook demonstrates three increasingly sophisticated orchestration pattern
 - Hierarchical Multi-Agent Architecture
 
 Each architecture introduces additional coordination mechanisms, enabling more scalable and modular AI workflows.
+
+---
+
+# 🤖 Agent Responsibilities
+
+The Multi-Agent system is composed of specialized AI agents, each responsible for a well-defined business function.
+
+| Agent | Primary Responsibility |
+|--------|------------------------|
+| Research Agent | Collects relevant information and performs research |
+| Writer Agent | Generates structured responses and reports |
+| Analyst Agent | Performs reasoning and analytical tasks |
+| Supervisor Agent | Coordinates specialist agents and manages workflow execution |
+| CEO Agent | Oversees enterprise-level orchestration and delegates work |
+| Research Team Leader | Manages research-focused specialist agents |
+| Writing Team Leader | Coordinates writing-focused specialist agents |
+| Data Researcher | Collects factual and structured information |
+| Market Researcher | Performs market and business research |
+| Technical Writer | Produces technical documentation |
+| Summary Writer | Generates concise summaries from collected information |
+
+Each agent is intentionally specialized to improve modularity, scalability, maintainability, and reasoning quality.
 
 ---
 
@@ -760,6 +814,44 @@ This project explores a broader set of orchestration strategies by showing how s
 
 These architectural patterns are representative of the types of designs used when building larger Agentic AI systems that emphasize modularity, coordination, and maintainability.
 
+---
+
+# 🔄 Workflow Execution Lifecycle
+
+Every request follows a structured execution lifecycle managed by LangGraph.
+
+```text
+User Request
+      │
+      ▼
+Initialize StateGraph
+      │
+      ▼
+Select Multi-Agent Architecture
+      │
+      ▼
+Route Task to Appropriate Agent
+      │
+      ▼
+Execute Specialized Agent
+      │
+      ▼
+Invoke External Tools (If Required)
+      │
+      ▼
+Update Workflow State
+      │
+      ▼
+Store Context using MemorySaver
+      │
+      ▼
+Generate Final Response
+```
+
+This graph-based execution model enables dynamic routing, modular task delegation, workflow persistence, and scalable AI orchestration.
+
+---
+
 # 📸 Screenshots
 
 ## 🏗️ System Architecture
@@ -941,6 +1033,28 @@ Production-Ready-Multi-Agent-AI-Orchestration-System/
 ├── README.md
 └── .env.example
 ```
+
+---
+
+# 📚 Concepts Covered
+
+This project demonstrates the practical implementation of several advanced Agentic AI concepts.
+
+- LangGraph StateGraph
+- Multi-Agent Systems
+- Specialized AI Agents
+- Agent Communication
+- Graph-Based Workflow Orchestration
+- Conditional Routing
+- Supervisor Pattern
+- Hierarchical Multi-Agent Architecture
+- MemorySaver
+- Tool Calling
+- Tavily Search Integration
+- Stateful AI Workflows
+- Enterprise AI Organization
+- Modular Agent Design
+- Dynamic Task Delegation
 
 ---
 
