@@ -277,7 +277,7 @@ This repository demonstrates four different architectural perspectives of the ov
 
 # 1️⃣ Overall System Architecture
 
-> 📷 Add **overall_system_architecture.png**
+<img width="1536" height="1024" alt="ChatGPT Image Jul 22, 2026, 12_52_45 PM" src="https://github.com/user-attachments/assets/c9dd4d4c-7e10-4340-97ea-9fa617c9b6e3" />
 
 This diagram provides a high-level overview of how LangGraph orchestrates different Multi-Agent workflows while integrating MemorySaver, Tool Calling, and external knowledge retrieval.
 
@@ -285,7 +285,7 @@ This diagram provides a high-level overview of how LangGraph orchestrates differ
 
 # 2️⃣ Simple Multi-Agent Architecture
 
-> 📷 Add **simple_multi_agent_architecture.png**
+<img width="1536" height="1024" alt="ChatGPT Image Jul 22, 2026, 12_55_47 PM" src="https://github.com/user-attachments/assets/e38bf333-18d3-4ebc-8036-998c19eb2744" />
 
 This architecture demonstrates direct collaboration between specialized AI agents.
 
@@ -297,7 +297,7 @@ This architecture is ideal for understanding the fundamentals of Multi-Agent Sys
 
 # 3️⃣ Supervisor-Based Multi-Agent Architecture
 
-> 📷 Add **supervisor_architecture.png**
+<img width="1536" height="1024" alt="ChatGPT Image Jul 22, 2026, 12_58_14 PM" src="https://github.com/user-attachments/assets/a06d0ad0-e917-416f-b70e-95fe5bb82dc3" />
 
 This workflow introduces a dedicated Supervisor Agent responsible for coordinating specialist agents.
 
@@ -309,21 +309,13 @@ This greatly improves workflow flexibility and scalability.
 
 # 4️⃣ Hierarchical Multi-Agent Architecture
 
-> 📷 Add **hierarchical_architecture.png**
+<img width="1536" height="1024" alt="ChatGPT Image Jul 22, 2026, 01_00_20 PM" src="https://github.com/user-attachments/assets/496bffcb-09d5-41f0-b4b6-6d7fbfe379dc" />
 
 This architecture simulates an enterprise organizational hierarchy.
 
 The CEO Agent delegates work to Team Leaders, who further coordinate specialist agents responsible for research, analysis, and content generation.
 
 This architecture demonstrates scalable AI organizations capable of handling complex business workflows.
-
----
-
-# 5️⃣ End-to-End Workflow
-
-> 📷 Add **workflow.png**
-
-This workflow illustrates the complete execution lifecycle from user request to final AI-generated response, including graph initialization, routing, memory management, tool calling, and response generation.
 
 ---
 
@@ -854,63 +846,45 @@ This graph-based execution model enables dynamic routing, modular task delegatio
 
 # 📸 Screenshots
 
-## 🏗️ System Architecture
-
-> **Add the System Architecture diagram here**
-
-```text
-screenshots/system_architecture.png
-```
-
----
-
-## 🔄 Multi-Agent Workflow
-
-> **Add the Multi-Agent Workflow diagram here**
-
-```text
-screenshots/workflow.png
-```
-
----
-
 ## 🤖 Simple Multi-Agent Execution
 
-> Demonstrates sequential collaboration between specialized AI agents.
+Demonstrates sequential collaboration between specialized AI agents.
 
-```text
-screenshots/simple_multi_agent.png
-```
+<img width="122" height="333" alt="image" src="https://github.com/user-attachments/assets/15ad0e00-a056-4266-b8f9-09ab6e0c2a27" />
 
 ---
 
 ## 👨‍💼 Supervisor-Based Multi-Agent Execution
 
-> Demonstrates intelligent routing through the Supervisor Agent.
+Demonstrates intelligent routing through the Supervisor Agent.
 
-```text
-screenshots/supervisor_agent.png
-```
+<img width="537" height="581" alt="image" src="https://github.com/user-attachments/assets/1d44ad2f-7d7e-400f-ba8c-05e2eadef1c6" />
 
 ---
 
 ## 🏢 Hierarchical Multi-Agent Execution
 
-> Demonstrates CEO-led orchestration with Team Leaders and Specialist Agents.
+Demonstrates CEO-led orchestration with Team Leaders and Specialist Agents.
 
-```text
-screenshots/hierarchical_agent.png
-```
+<img width="772" height="372" alt="image" src="https://github.com/user-attachments/assets/eb72aef8-fe8c-4087-ae61-4e8b34f155d4" />
 
 ---
 
 ## 💬 Sample Output
 
-> Add one or more screenshots showing the execution results of each architecture.
+<img width="1479" height="939" alt="image" src="https://github.com/user-attachments/assets/d77f6f45-6487-47bd-b5a9-b7982505a14e" />
 
-```text
-screenshots/output.png
-```
+---
+
+<img width="1483" height="973" alt="image" src="https://github.com/user-attachments/assets/177b3678-edb9-44c1-bc6f-c3b4d6ac43eb" />
+
+---
+
+<img width="1486" height="983" alt="image" src="https://github.com/user-attachments/assets/90a02056-8e1a-43e7-a75c-6224606e72f3" />
+
+---
+
+<img width="1482" height="938" alt="image" src="https://github.com/user-attachments/assets/fed1138c-5397-4942-8f48-7ed116d5ccdb" />
 
 ---
 
@@ -1023,7 +997,6 @@ Production-Ready-Multi-Agent-AI-Orchestration-System/
 │
 ├── screenshots/
 │   ├── system_architecture.png
-│   ├── workflow.png
 │   ├── simple_multi_agent.png
 │   ├── supervisor_agent.png
 │   ├── hierarchical_agent.png
